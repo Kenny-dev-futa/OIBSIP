@@ -4,7 +4,7 @@ A functional calculator built with HTML, CSS, and JavaScript as part of my Oasis
 
 ## Preview
 
-![Calculator Preview](calculator-preview.png)
+![Calculator Preview](Calculator-Preview.png)
 
 ## Features
 
