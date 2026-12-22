@@ -113,8 +113,8 @@ OIBSIP/
 **Kehinde Adeyemo**
 
 - GitHub: [Kenny-dev-futa](https://github.com/Kenny-dev-futa)
-- LinkedIn: [Kehinde Adeyemo](https://www.linkedin.com/in/kehinde-adeyemo-643b5741b/)
-- Portfolio: [Visit My Portfolio](https://kehinde-adeyemofrontenddev.vercel.app/)
+- LinkedIn: [Kehinde Adeyemo](https://www.linkedin.com/in/kehinde-adeyemo-/)
+- Portfolio: [Visit My Portfolio](https://kehindeadeyemo.vercel.app/)
 
 ---
 
