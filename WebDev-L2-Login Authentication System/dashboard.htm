@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | ArchiWeb</title>
+
+    <link rel="stylesheet" href="signin.css">
+    <script src="auth.js" defer></script>
+    <script src="dashboard.js" defer></script>
+</head>
+
+<body class="dashboard-page">
+
+    <main class="dashboard-container">
+
+        <header class="dashboard-header">
+            <h2>ArchiWeb</h2>
+            <button id="logoutButton" class="auth-button" type="button">Logout</button>
+        </header>
+
+        <section class="dashboard-content">
+            <h1>Welcome, <span id="userName">User</span>!</h1>
+            <p>You have successfully logged in to your ArchiWeb account.</p>
+            <p id="userEmail"></p>
+        </section>
+
+    </main>
+
+    <footer class="auth-footer">
+        <p>&copy; 2026 ArchiWeb. All rights reserved.</p>
+        <p>Designed by Kehinde Mujeeb Adeyemo.</p>
+    </footer>
+
+</body>
+</html>

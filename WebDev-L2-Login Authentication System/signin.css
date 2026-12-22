@@ -1,0 +1,476 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #111111;
+    --dark: #1c1c1c;
+    --gray: #777777;
+    --light-gray: #e5e5e5;
+    --white: #ffffff;
+    --background: #f3f3f3;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--background);
+    color: var(--black);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 25px 20px 12px;
+}
+
+/* MAIN AUTH CARD */
+.auth-container {
+    width: 100%;
+    max-width: 1000px;
+    height: 80vh;
+    max-height: 750px;
+    min-height: 480px;
+    margin: auto;
+    display: flex;
+    background: var(--white);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.08);
+}
+
+/* IMAGE SECTION */
+.auth-image {
+    flex: 1;
+    background: #e8e8e8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 30px;
+}
+
+.auth-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* FORM SECTION */
+.auth-form {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    min-width: 0;
+}
+
+.form-content {
+    width: 100%;
+    max-width: 390px;
+}
+
+.form-content h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+    letter-spacing: -1px;
+}
+
+.form-content > p {
+    color: var(--gray);
+    font-size: 0.95rem;
+    margin-bottom: 28px;
+}
+
+/* INPUT GROUPS */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 48px;
+    padding: 0 14px;
+    border: 1px solid var(--light-gray);
+    border-radius: 7px;
+    outline: none;
+    font-family: inherit;
+    font-size: 0.9rem;
+    background: #fafafa;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus {
+    border-color: var(--black);
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.06);
+}
+
+.form-group input::placeholder {
+    color: #aaaaaa;
+}
+
+.form-group small {
+    display: block;
+    margin-top: 6px;
+    color: var(--gray);
+    font-size: 0.75rem;
+}
+
+/* PASSWORD SHOW / HIDE (button is added by js/auth.js) */
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input {
+    padding-right: 46px;
+}
+
+.toggle-password {
+    position: absolute;
+    top: 50%;
+    right: 6px;
+    transform: translateY(-50%);
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--gray);
+    cursor: pointer;
+}
+
+.toggle-password:hover {
+    color: var(--black);
+}
+
+.toggle-password:focus-visible {
+    outline: 2px solid #555555;
+    outline-offset: 2px;
+}
+
+/* BUTTON */
+.auth-button {
+    width: 100%;
+    height: 49px;
+    border: none;
+    border-radius: 7px;
+    background: var(--black);
+    color: var(--white);
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.auth-button:hover {
+    background: #333333;
+    transform: translateY(-1px);
+}
+
+.auth-button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* FORM MESSAGES */
+.message {
+    min-height: 18px;
+    margin-bottom: 10px;
+    font-size: 0.82rem;
+}
+
+.message.error {
+    color: #d62828;
+}
+
+.message.success {
+    color: #238636;
+}
+
+/* LOGIN / SIGNUP SWITCH */
+.auth-switch {
+    margin-top: 22px;
+    text-align: center;
+    font-size: 0.88rem;
+    color: var(--gray);
+}
+
+.auth-switch a {
+    color: var(--black);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+.auth-footer {
+    width: 100%;
+    text-align: center;
+    padding: 12px 0 0;
+    color: var(--gray);
+    font-size: 0.75rem;
+}
+
+.auth-footer p + p {
+    margin-top: 4px;
+}
+
+/* =================================
+   SIGNUP PAGE ONLY
+================================= */
+
+.signup-page .auth-form {
+    align-items: flex-start;
+    justify-content: center;
+    padding: 25px 40px;
+    overflow-y: auto;
+}
+
+.signup-page .form-content {
+    max-width: 390px;
+    margin: auto 0;
+    flex-shrink: 0;
+}
+
+.signup-page .form-content h1 {
+    font-size: 1.9rem;
+    margin-bottom: 4px;
+}
+
+.signup-page .form-content > p {
+    font-size: 0.88rem;
+    margin-bottom: 18px;
+}
+
+.signup-page .form-group {
+    margin-bottom: 12px;
+}
+
+.signup-page .form-group label {
+    font-size: 0.85rem;
+    margin-bottom: 5px;
+}
+
+.signup-page .form-group input {
+    height: 43px;
+    font-size: 0.88rem;
+}
+
+.signup-page .toggle-password {
+    width: 32px;
+    height: 32px;
+}
+
+.signup-page .form-group small {
+    margin-top: 4px;
+    font-size: 0.74rem;
+}
+
+.signup-page .message {
+    min-height: 16px;
+    margin-bottom: 8px;
+    font-size: 0.8rem;
+}
+
+.signup-page .auth-button {
+    height: 45px;
+}
+
+.signup-page .auth-switch {
+    margin-top: 14px;
+    font-size: 0.85rem;
+}
+
+/* =================================
+   DASHBOARD
+================================= */
+
+.dashboard-page {
+    justify-content: center;
+}
+
+.dashboard-container {
+    width: 100%;
+    max-width: 1000px;
+    min-height: 80vh;
+    margin: auto;
+    padding: 35px;
+    background: var(--white);
+    border-radius: 18px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--light-gray);
+}
+
+.dashboard-header h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.dashboard-header .auth-button {
+    width: 110px;
+}
+
+.dashboard-content {
+    padding: 70px 0;
+}
+
+.dashboard-content h1 {
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+}
+
+.dashboard-content p {
+    color: var(--gray);
+    font-size: 1rem;
+}
+
+/* =================================
+   RESPONSIVE (kept last so it overrides everything above)
+================================= */
+
+/* TABLETS */
+@media (max-width: 850px) {
+    .auth-container {
+        max-width: 750px;
+    }
+
+    .auth-form {
+        padding: 30px;
+    }
+
+    .signup-page .auth-form {
+        padding: 22px 25px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 720px) {
+    body {
+        padding: 15px 12px 10px;
+    }
+
+    .auth-container {
+        height: 80vh;
+        min-height: 0;
+        max-height: 750px;
+        flex-direction: column;
+        max-width: 480px;
+    }
+
+    .auth-image {
+        flex: none;
+        height: 140px;
+        padding: 12px;
+    }
+
+    .auth-form {
+        flex: 1;
+        width: 100%;
+        padding: 25px;
+        overflow-y: auto;
+    }
+
+    .form-content {
+        max-width: 390px;
+    }
+
+    .signup-page .auth-container {
+        height: 80vh;
+    }
+
+    .signup-page .auth-image {
+        height: 90px;
+        flex-shrink: 0;
+    }
+
+    .signup-page .auth-form {
+        flex: 1;
+        min-height: 0;
+        justify-content: center;
+        padding: 18px 25px;
+    }
+
+    .signup-page .form-content {
+        margin: auto 0;
+    }
+
+    .dashboard-container {
+        padding: 22px;
+    }
+
+    .dashboard-content {
+        padding: 45px 0;
+    }
+
+    .dashboard-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .auth-footer {
+        font-size: 0.7rem;
+    }
+}
+
+/* SMALL PHONES */
+@media (max-width: 400px) {
+    .auth-container {
+        border-radius: 12px;
+    }
+
+    .auth-image {
+        height: 110px;
+    }
+
+    .auth-form {
+        padding: 20px 18px;
+    }
+
+    .form-content h1 {
+        font-size: 1.7rem;
+    }
+
+    .signup-page .auth-image {
+        height: 75px;
+    }
+
+    .signup-page .auth-form {
+        padding: 15px 18px;
+    }
+
+    .signup-page .form-content h1 {
+        font-size: 1.6rem;
+    }
+
+    .signup-page .form-group {
+        margin-bottom: 10px;
+    }
+}
+/* Text fallback until the original archiweb.png is supplied. */
+.original-logo-text { font-size: 3rem; font-weight: 800; letter-spacing: -2px; }
+#passwordMatchMessage { margin-top: 6px; margin-bottom: 0; }
