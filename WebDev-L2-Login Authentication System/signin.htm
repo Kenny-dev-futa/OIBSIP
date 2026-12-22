@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | ArchiWeb</title>
+
+    <link rel="stylesheet" href="signin.css">
+    <script src="auth.js" defer></script>
+    <script src="signin.js" defer></script>
+</head>
+
+<body>
+
+    <main class="auth-container">
+
+        <section class="auth-image">
+             <img src="archiweb.png" alt="ArchiWeb">
+            
+        </section>
+
+        <section class="auth-form">
+            <div class="form-content">
+
+                <h1>Welcome Back</h1>
+                <p>Login to your ArchiWeb account.</p>
+
+                <form id="loginForm" novalidate>
+
+                    <div class="form-group">
+                        <label for="loginEmail">Email Address</label>
+                        <input type="email" id="loginEmail" name="email"
+                            placeholder="Enter your email" autocomplete="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" id="loginPassword" name="password"
+                            placeholder="Enter your password" autocomplete="current-password" required>
+                    </div>
+
+                    <p id="loginMessage" class="message" aria-live="polite"></p>
+
+                    <button type="submit" class="auth-button">Login</button>
+
+                </form>
+
+                <p class="auth-switch">
+                    Don't have an account?
+                    <a href="signup.htm">Register here</a>
+                </p>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="auth-footer">
+        <p>&copy; 2026 ArchiWeb. All rights reserved.</p>
+        <p>Designed by Kehinde Mujeeb Adeyemo.</p>
+    </footer>
+
+</body>
+</html>
