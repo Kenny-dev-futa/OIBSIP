@@ -1,6 +1,6 @@
 # Login Authentication System
 
-![Login Authentication System](./archiweb.png)
+![Login Authentication System](./Login.PNG)
 
 A responsive login authentication system built with HTML, CSS, and JavaScript, featuring user registration, login functionality, and form validation.
 
